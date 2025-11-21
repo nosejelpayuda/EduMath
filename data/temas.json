@@ -1,0 +1,58 @@
+[
+  {
+    "id": "triangulos",
+    "tema": "Triángulos",
+    "categoria": "Geometría",
+    "descripcion": "Figuras geométricas que tienen tres lados y tres ángulos.",
+    "formulas": [
+      "Área = (base × altura) / 2",
+      "Suma de ángulos interiores = 180°"
+    ],
+    "imagen": "triangulos.png",
+    "palabras_clave": [
+      "triangulo",
+      "triángulo",
+      "triángulos",
+      "geometria",
+      "area",
+      "perimetro"
+    ]
+  },
+  {
+    "id": "circunferencia",
+    "tema": "Circunferencia y círculo",
+    "categoria": "Geometría",
+    "descripcion": "Conjunto de puntos que están a la misma distancia de un punto fijo llamado centro.",
+    "formulas": [
+      "Longitud = 2 · π · r",
+      "Área = π · r²"
+    ],
+    "imagen": "circunferencia.png",
+    "palabras_clave": [
+      "circulo",
+      "circunferencia",
+      "radio",
+      "diametro",
+      "geometria"
+    ]
+  },
+  {
+    "id": "rectas_notables",
+    "tema": "Rectas notables en el triángulo",
+    "categoria": "Geometría",
+    "descripcion": "Mediatrices, medianas, alturas y bisectrices dentro de un triángulo.",
+    "formulas": [
+      "Punto de intersección de las medianas: baricentro",
+      "Punto de intersección de las mediatrices: circuncentro"
+    ],
+    "imagen": "rectas_notables.png",
+    "palabras_clave": [
+      "mediatriz",
+      "mediana",
+      "altura",
+      "bisectriz",
+      "triangulo",
+      "geometria"
+    ]
+  }
+]
